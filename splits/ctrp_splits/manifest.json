@@ -1,0 +1,96 @@
+{
+  "dataset": "CTRPv2",
+  "target": "AUC(value)",
+  "n_rows": 27433,
+  "n_cell": 639,
+  "n_drug": 51,
+  "seeds": [
+    0,
+    42,
+    256,
+    3407,
+    114514
+  ],
+  "splits": {
+    "random_s0": {
+      "split_hash": "e55526018e8d32bb88c38394a2f5235c70ca4fca265ebf5571158993f5144979",
+      "n_train": 21947,
+      "n_val": 2743,
+      "n_test": 2743,
+      "n_test_cell": 626,
+      "n_test_drug": 51
+    },
+    "random_s42": {
+      "split_hash": "08e7fac0a0afccf8278c8b8be842a1347c90d3540fec05faa9084a1e32578735",
+      "n_train": 21947,
+      "n_val": 2743,
+      "n_test": 2743,
+      "n_test_cell": 620,
+      "n_test_drug": 51
+    },
+    "random_s256": {
+      "split_hash": "06cab01cc24b4530a6d2c3c20b9082f0301e28db70f2acff1f9ef8a0776bed81",
+      "n_train": 21947,
+      "n_val": 2743,
+      "n_test": 2743,
+      "n_test_cell": 627,
+      "n_test_drug": 51
+    },
+    "random_s3407": {
+      "split_hash": "7ceecaa57baedd97ff4cd0e36bb995bbdd81a0f5b630b1d7b950c6b086d5b21b",
+      "n_train": 21947,
+      "n_val": 2743,
+      "n_test": 2743,
+      "n_test_cell": 627,
+      "n_test_drug": 51
+    },
+    "random_s114514": {
+      "split_hash": "d15e4c9abbaa96812f9072229fcb9f9daaaba68321c291e8a0b045470ed5325d",
+      "n_train": 21947,
+      "n_val": 2743,
+      "n_test": 2743,
+      "n_test_cell": 619,
+      "n_test_drug": 51
+    },
+    "cold_cell_s0": {
+      "split_hash": "3a8e79b4a0933d03520dc82af0c62ae3634ef7d5dc3c25cbc050e0f5583c189e",
+      "n_train": 19694,
+      "n_val": 2188,
+      "n_test": 5551,
+      "n_test_cell": 128,
+      "n_test_drug": 51
+    },
+    "cold_cell_s42": {
+      "split_hash": "17bf6a1fdb34a4e2982415ff5e636bc346ea88676bf882868f67cd0aef9030b1",
+      "n_train": 19761,
+      "n_val": 2196,
+      "n_test": 5476,
+      "n_test_cell": 128,
+      "n_test_drug": 51
+    },
+    "cold_cell_s256": {
+      "split_hash": "2482ea16f0e7db3e8de456f7bdfb45e235c73a2db94be1c7e7565714a775d513",
+      "n_train": 19791,
+      "n_val": 2199,
+      "n_test": 5443,
+      "n_test_cell": 128,
+      "n_test_drug": 51
+    },
+    "cold_cell_s3407": {
+      "split_hash": "116252676757bb430c378f2b02401b778c97b0c0db45c88af2dc8285c46c4039",
+      "n_train": 19726,
+      "n_val": 2192,
+      "n_test": 5515,
+      "n_test_cell": 128,
+      "n_test_drug": 51
+    },
+    "cold_cell_s114514": {
+      "split_hash": "1888ff9a6fbe5e70e18e62cb78c025ec6956ca397d1df832dfa3cb940ad8855e",
+      "n_train": 19666,
+      "n_val": 2185,
+      "n_test": 5582,
+      "n_test_cell": 128,
+      "n_test_drug": 51
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Core
+torch>=2.0
+torch-geometric>=2.5
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+statsmodels>=0.14
+
+# torch_sparse / torch_scatter are intentionally absent: src/compat_patch.py
+# provides pure-PyTorch stubs for the operators used by this release.

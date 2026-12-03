@@ -1,0 +1,7 @@
+model,params,random_MSE,random_R2,coldcell_MSE,coldcell_R2,per_run_time
+Zero-parameter bound (mu + cell + drug),0,0.7251 ± 0.0109,—,1.1417 ± 0.1180,—,—
+MultiDRP (transductive),16;150;000,0.2258 ± 0.0152,0.9666,n/a (transductive),—,—
+DeepFusionCDR,789;890,0.8738 ± 0.0494,0.8706,0.9527 ± 0.1027,0.8583,29.0 min
+BANDRP (full-modality upper bound),6;314;759,0.0994 ± 0.0047,0.9853,0.2088 ± 0.0151,0.9689,15.2 min
+"v1 VN-GAT-DOD (frozen AE, feat=32)",1;736;535,0.2833 ± 0.0678,0.9581,0.5402 ± 0.0640,0.9196,—
+v2_Full (ours),4;270;167,0.0652 ± 0.0034,0.9903,0.1630 ± 0.0159,0.9758,14.2 min

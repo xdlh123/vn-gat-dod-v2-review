@@ -1,0 +1,21 @@
+model_or_side,item,rho_median_or_keep,rho_median_sd,rho_mean_or_keep,rho_mean_sd,ndcg10_or_na,ndcg10_sd,n_group
+v2_Full,S0 full,0.987617,0.000555369,0.983974,0.00106746,0.926653,0.0041079,257.0
+v2_Full,S3 RNA-seq only,0.972565,0.00176711,0.966481,0.00223455,0.885489,0.00272562,257.0
+BANDRP,S0 full,0.983933,0.000656973,0.979282,0.00134712,0.917832,0.00601693,257.0
+BANDRP,S3 RNA-seq only,0.679007,0.0847707,0.670753,0.0791978,0.554312,0.146645,257.0
+v2_Full,batch1_max_abs,4.52995e-07,,,,,,
+v2_Full,batch1_lat_ms,6.38139,,,,,,
+v2_RandomMask,batch1_max_abs,5.00679e-07,,,,,,
+v2_RandomMask,batch1_lat_ms,5.34173,,,,,,
+v2_w/o_DOD,batch1_max_abs,5.90086e-07,,,,,,
+v2_w/o_DOD,batch1_lat_ms,10.9328,,,,,,
+v2_w/o_Bridge,batch1_max_abs,5.00679e-07,,,,,,
+v2_w/o_Bridge,batch1_lat_ms,4.30051,,,,,,
+cell,crispr,0.949984,9.9421e-06,,,,,
+cell,methylation,0.941038,0.00641878,,,,,
+cell,proteomics,0.949972,2.48435e-05,,,,,
+cell,transcriptomics,0.948203,0.00123189,,,,,
+drug,2dMACCS,0.949964,2.72261e-05,,,,,
+drug,2dmorgan,0.949978,3.0392e-05,,,,,
+drug,image,0.543901,0.0968452,,,,,
+drug,graph,0.58826,0.195922,,,,,

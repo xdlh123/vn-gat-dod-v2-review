@@ -1,0 +1,13 @@
+scenario,mask,comparison,n,mean_a,mean_b,delta_pct,t,p,p_holm
+cold_cell,S0_Full,v2_Full vs BANDRP,5,0.163,0.208804,28.1009,28.022,9.64889e-06,5.78933e-05
+cold_cell,S1_Drop1Omics_Random,v2_Full vs BANDRP,5,0.184871,1.53637,731.05,6.19553,0.00345094,0.0103528
+cold_cell,S2_Drop2Omics_Random,v2_Full vs BANDRP,5,0.230544,3.16412,1272.46,6.06515,0.00373172,0.0103528
+cold_cell,S3_RNA_Only,v2_Full vs BANDRP,5,0.380372,6.49161,1606.65,4.92636,0.00789335,0.0103528
+cold_cell,S4_Drop1Drug_Random,v2_Full vs BANDRP,5,0.179468,0.292684,63.0846,17.908,5.71461e-05,0.00028573
+cold_cell,S5_Drop2Views_Cross,v2_Full vs BANDRP,5,0.199889,1.78123,791.107,6.94745,0.00225489,0.00901957
+cold_cell,S0_Full,v2_Full vs v2_RandomMask,5,0.163,0.181281,11.2155,6.73198,0.00253658,0.0126829
+cold_cell,S1_Drop1Omics_Random,v2_Full vs v2_RandomMask,5,0.184871,0.190947,3.28653,1.62759,0.178941,0.445378
+cold_cell,S2_Drop2Omics_Random,v2_Full vs v2_RandomMask,5,0.230544,0.209911,-8.94976,-4.87624,0.00818279,0.0327312
+cold_cell,S3_RNA_Only,v2_Full vs v2_RandomMask,5,0.380372,0.285441,-24.9573,-17.7399,5.932e-05,0.00035592
+cold_cell,S4_Drop1Drug_Random,v2_Full vs v2_RandomMask,5,0.179468,0.186122,3.70765,1.78705,0.148459,0.445378
+cold_cell,S5_Drop2Views_Cross,v2_Full vs v2_RandomMask,5,0.199889,0.195291,-2.30056,-1.03541,0.358967,0.445378
